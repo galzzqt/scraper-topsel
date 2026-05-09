@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topsell Scraper</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="main-header">
+            <div class="logo">
+                <i data-lucide="layout-dashboard"></i>
+                <h1>Topsell <span>Scrapper</span></h1>
+            </div>
+            <div class="status-indicator">
+                <span class="pulse-dot"></span>
+                <span id="system-status-text">Sistem Siaga</span>
+            </div>
+        </header>
+
+        <main class="dashboard-grid">
+            <!-- Left Column: Controls -->
+            <div class="controls-col">
+
+                <!-- Platform Selection -->
+                <section class="card" style="margin-bottom: 20px;">
+                    <div class="card-body" style="padding: 15px 20px;">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="platform" style="font-weight: 600;">Pilih Platform (Marketplace)</label>
+                            <select id="platform" name="platform"
+                                style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #ccc; font-size: 0.9rem; background-color: #fff;">
+                                <option value="shopee">Shopee</option>
+                                <option value="tokopedia">Tokopedia</option>
+                            </select>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Login Management Card -->
+                <section class="card">
+                    <div class="card-header">
+                        <i data-lucide="key"></i>
+                        <h2>Manajemen Login</h2>
+                    </div>
+                    <div class="card-body">
+                        <p class="description">Simpan sesi login Anda untuk melewati proteksi bot. Buka browser, login,
+                            lalu konfirmasi.</p>
+
+                        <div class="button-group">
+                            <button id="btn-start-login" class="btn btn-primary">
+                                <i data-lucide="log-in"></i> Buka Browser Login
+                            </button>
+                            <button id="btn-confirm-login" class="btn btn-success" disabled>
+                                <i data-lucide="check-circle"></i> Simpan & Tutup
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Scraper Configuration Card -->
+                <section class="card mt-4">
+                    <div class="card-header">
+                        <i data-lucide="download"></i>
+                        <h2>Ambil Ulasan (Scrape)</h2>
+                    </div>
+                    <div class="card-body">
+                        <form id="scrape-form">
+                            <div class="form-group">
+                                <label for="url">URL Produk</label>
+                                <input type="url" id="url" name="url" placeholder="https://url.co.id/..." required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group half">
+                                    <label for="max_reviews">Maksimal Ulasan (Opsional)</label>
+                                    <input type="number" id="max_reviews" name="max_reviews" placeholder="cth. 100">
+                                </div>
+                                <div class="form-group half checkbox-group">
+                                    <label class="toggle-container">
+                                        <input type="checkbox" id="headed" name="headed">
+                                        <span class="toggle-label">Tampilkan Browser</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button type="submit" id="btn-start-scrape" class="btn btn-primary full-width">
+                                <i data-lucide="play"></i> Mulai Scraping
+                            </button>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- Danger Zone -->
+                <section class="card mt-4 danger-zone">
+                    <div class="card-body">
+                        <button id="btn-stop-process" class="btn btn-danger full-width" disabled>
+                            <i data-lucide="square"></i> Hentikan Proses Berjalan
+                        </button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Terminal/Logs -->
+            <div class="logs-col card">
+                <div class="card-header">
+                    <i data-lucide="terminal"></i>
+                    <h2>Output Terminal</h2>
+                </div>
+                <div class="terminal-window" id="terminal">
+                    <pre id="log-output">Selamat datang diTopsell Scraper. Siap.\n</pre>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,282 @@
+[
+  {
+    "name": "_sapid",
+    "value": "28f2ebb280871adb2daf27b0a813822b4f15a608bc9f6d75ea1c977d",
+    "domain": "shopee.co.id",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "csrftoken",
+    "value": "d1nCxo910IrxBAH1fx7pSlgTMyfsZmX1",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.2110849267.1777431977",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1785207976,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_SI",
+    "value": "LwjvaQAAAABOa0xUYXBmTBy0JQAAAAAAVXZXa1lzTjU=",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1777518418.774798,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_SEC_SI",
+    "value": "v1-VmNhbEFWakJPUXhkOUpjTWVaNVN9v7Y5uVe6QqStWAiQo0XGsljHE4texjxkL/Jvg/6627KwwMg/I9Ck1I8z+noZ+2SNSYLWFGBmbMB6bqs=",
+    "domain": "shopee.co.id",
+    "path": "/",
+    "expires": 1777518678.231645,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_F",
+    "value": "AJ4dBp5LUocT5f0YUYn6UGMLLtVI0kFj",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811991978.23167,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "REC_T_ID",
+    "value": "6447e4ab-4378-11f1-88b1-8a17bf40ba05",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811991978.231692,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.1708489807.1777431979",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811991978.858412,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_QPWSDCXHZQA",
+    "value": "d34b51ff-02b9-402a-b199-d0b1614aecff",
+    "domain": "shopee.co.id",
+    "path": "/",
+    "expires": 1808967978,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "REC7iLP4Q",
+    "value": "69121cfc-13e7-44d2-9372-70268c95a87a",
+    "domain": "shopee.co.id",
+    "path": "/",
+    "expires": 1808968019,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.2.1777431979319.750696463733772353",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1785208147,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "language",
+    "value": "id",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811991981.459956,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_CLIENTID",
+    "value": "QUo0ZEJwNUxVb2NUxefyngzhkbdrtqco",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811992011.229023,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_ST",
+    "value": "SG1HSTdNZm9ua2JQNERkM3E7aD+rmy+rFNGTev43cvQa8yOwDmg/OZCxYGqT4q6rJo0nPLksV0UgAVFLJnV6kuKUHJL5dCRAGInY63Q7ZNOu2x6LiZ9KYciMntvHcXxXL7ofTJLGpthqJf0pVODogjxaIpKVwap/3+2XRAc+XWd+WciYgXMqOCoC8Tunb2xmNvPnmNb+RjM7+1cI8zMP0g==.AFFOAfKiJzBcQDEK8bUgSrtApBFv8AmgDnYqs8jN1pTh",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811992011.22792,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_EC",
+    "value": "Z0tvVERPWEp3M1ZsRnJoeHtnbrjdyss97Jj18mATG7TJMPHPbE6bqRw7jH03x92kiHMNg8oUFT6vhb4ZGnAVu3mxajNc2OR76zK0ZZwwLmTG/peOOKLvQ0Uq57QlgFlPXY8yMK8C72GHxVyPwA31ZPhO4D3DAEO9aDzPXmWRS2/ZS7sm2yKozpw3P5AkrZxw7SeQHLQS9HJCJUO88sHdRQ==.AC0FdUsikSW4QevfmEgbadPAyboNn9UOn7wvFOQ32veJ",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811992011.229217,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_U",
+    "value": "164337032",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811992011.229706,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUk-2mvY1J_XK2W-Nz0Qcyi4jL8hHUNUjRG4u3vtkPhGHZAjWJVuG5_OCnS3d9s",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1811992014.162326,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "SPC_IA",
+    "value": "1",
+    "domain": "shopee.co.id",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_R_T_ID",
+    "value": "8rLoE0O13fkaspOXaBuhNU0xhJePQ1Fp2kXmnIWQwBcy26EpKlA3RRVVJrutXGblDNxK+/2YmbiGfYi1Lp9xpAS2aFA4G6H6q+6OSm0tayqK0vzrss9bnC7b96IjGWzAy+WelMXztcu8m73sbOkatspY77W7Id40HVzuDU07VYw=",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811992018.774967,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_R_T_IV",
+    "value": "TlhZN20xeVRiRUxTQ1FTVQ==",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811992018.775053,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_T_ID",
+    "value": "8rLoE0O13fkaspOXaBuhNU0xhJePQ1Fp2kXmnIWQwBcy26EpKlA3RRVVJrutXGblDNxK+/2YmbiGfYi1Lp9xpAS2aFA4G6H6q+6OSm0tayqK0vzrss9bnC7b96IjGWzAy+WelMXztcu8m73sbOkatspY77W7Id40HVzuDU07VYw=",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811992018.775126,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_T_IV",
+    "value": "TlhZN20xeVRiRUxTQ1FTVQ==",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811992018.775199,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_SI",
+    "value": "LwjvaQAAAABOa0xUYXBmTBy0JQAAAAAAVXZXa1lzTjU=",
+    "domain": "seller.shopee.co.id",
+    "path": "/",
+    "expires": 1777518539.156259,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_SEC_SI",
+    "value": "v1-eVhqN0RRTmx5ZDNPd0VmTT9s0LhY3FltWA09rrnSqHqmw6qjwFajrHCWeCqdq3np1p7CZu8SpXAwElBBAxONs3ABQlzywpvNWjfilGhwf6g=",
+    "domain": "seller.shopee.co.id",
+    "path": "/",
+    "expires": 1777518717.684389,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_CDS_CHAT",
+    "value": "144029a3-8910-46cc-989b-94a2f607b386",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "shopee_webUnique_ccd",
+    "value": "yu%2FgwrURRZY5zV1MB7ZoFw%3D%3D%7CHPOQIxG%2FNZTruf4FRncfKj86pilzHxq1vMQKpkV2CWfYtHDJwOLt54on%2F3dHz8D2bCAc7Ow1ENnYC%2BhT6vNc7FQ%3D%7CDCw8vLAaoPmPpgZR%7C08%7C3",
+    "domain": "shopee.co.id",
+    "path": "/",
+    "expires": 1808968019,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ds",
+    "value": "d1fafe7a9306e9c26c9012b41685f638",
+    "domain": "shopee.co.id",
+    "path": "/",
+    "expires": 1808968019,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_SW6D8G0HXK",
+    "value": "GS2.1.s1777431978$o1$g1$t1777432148$j60$l1$h11547102",
+    "domain": ".shopee.co.id",
+    "path": "/",
+    "expires": 1811992148.837505,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]
